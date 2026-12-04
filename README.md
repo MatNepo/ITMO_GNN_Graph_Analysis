@@ -1,6 +1,6 @@
 # Graph Data Analysis and Deep Learning Labs
 
-Labs for the ITMO University course "Graph Data Analysis and Deep Learning", semester 2.
+Labs for the ITMO University course "Graph Data Analysis and Deep Learning".
 
 Course materials: [gnn-course-itmo](https://github.com/rustam-azimov/gnn-course-itmo)
 
